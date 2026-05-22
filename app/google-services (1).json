@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "234817103686",
+    "project_id": "mangaapp-67bfd",
+    "storage_bucket": "mangaapp-67bfd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:234817103686:android:4b27e0668293dad80ba747",
+        "android_client_info": {
+          "package_name": "com.example.mangaapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPWEXdWTGDs00sgy-iU7HzS1rj_rR_JWo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

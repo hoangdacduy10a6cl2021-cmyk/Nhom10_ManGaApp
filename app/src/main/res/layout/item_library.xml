@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="#1A1A1A"
+    android:padding="12dp"
+    android:layout_marginBottom="8dp"
+    android:gravity="center_vertical">
+
+    <!-- Ảnh bìa -->
+    <ImageView
+        android:id="@+id/ivCover"
+        android:layout_width="56dp"
+        android:layout_height="76dp"
+        android:scaleType="centerCrop"
+        android:background="#333333"
+        android:layout_marginEnd="12dp" />
+
+    <!-- Thông tin -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <!-- Tên truyện -->
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:text="Tên truyện" />
+
+        <!-- Chương đang đọc / chương lịch sử -->
+        <TextView
+            android:id="@+id/tvChapter"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#8B5CF6"
+            android:textSize="13sp"
+            android:layout_marginTop="4dp"
+            android:text="Chương 0" />
+
+        <!-- Meta: thời gian / tác giả / trạng thái -->
+        <TextView
+            android:id="@+id/tvMeta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#666666"
+            android:textSize="12sp"
+            android:layout_marginTop="4dp"
+            android:text="" />
+
+    </LinearLayout>
+
+</LinearLayout>

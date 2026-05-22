@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base theme (giữ Material3) -->
+    <style name="Base.Theme.MangaApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- màu tùy chỉnh -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <!-- Theme chính của app -->
+    <style name="Theme.MangaApp" parent="Base.Theme.MangaApp" />
+
+</resources>
